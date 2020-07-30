@@ -1,38 +1,7 @@
-# Database Schema
+# Database Schema for Quiz App
 
-## Categories
-##### name, string
+## Relational Model
+![Relational Model](https://github.com/avinashupadhya99/Quiz-App/blob/master/wiki-resources/Relation%20Diagram.PNG)
 
-## Quizzes
-##### name, string
-##### timestamps
-
-## Questions
-##### question, string
-##### score, integer
-##### quiz_id => quiz.id
-
-## Options
-##### opt name, string
-##### is_answer, boolean
-##### question_id => question.id
-
-## Quiz Categories
-##### quiz_id => quiz.id
-##### category_id => category.id
-
-## User
-##### username, string
-##### email, email
-##### password, password
-
-## Submission
-##### score, integer
-##### timestamps
-##### quiz_id => quiz.id
-##### user_id => user.id
-
-## Quest Submission
-##### option, string
-##### question_id, integer
-##### submission_id => submission.id
+## ER Diagram
+![ER Diagram](https://github.com/avinashupadhya99/Quiz-App/blob/master/wiki-resources/ER%20Diagram.PNG)
